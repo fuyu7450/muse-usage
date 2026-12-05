@@ -1,9 +1,1 @@
-{
-  "used_percent": 15,
-  "left_percent": 85,
-  "days_left": 0,
-  "reset_label": "12月5日 20:22",
-  "reset_at": "2026-12-05T20:22:00+09:00",
-  "plan": "free weekly",
-  "updated_at": "2026-12-05T15:32:22+09:00"
-}
+{"days_left":7,"left_percent":100,"plan":"free weekly","reset_at":"2026-12-12T20:32:00+09:00","reset_label":"12月12日 20:32","updated_at":"2026-12-05T20:32:13+09:00","used_percent":0}
